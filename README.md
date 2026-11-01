@@ -12,6 +12,7 @@
 *(Animated demonstration of the live pipeline rendering incoming DICOM slices with bounding boxes)*
 ![PRISM Live Demonstration](docs/assets/prism_demo.gif)
 
+
 ---
 
 ## Project Goals
